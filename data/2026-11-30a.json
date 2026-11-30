@@ -1,0 +1,24 @@
+{
+  "phrase_en": "boil the ocean",
+  "phrase_pron": "/bɔɪl ði ˈoʊʃən/",
+  "meaning_cn": "摊子铺太大<em>做不完</em>",
+  "trap_x": "字面意思：把整片海煮干",
+  "trap_check": "真正意思：一口吞下全部，注定收不了尾",
+  "examples": [
+    {
+      "source": "Garry Tan·garryslist（2026-02）",
+      "en": "\"You know the phrase: 'Don't boil the ocean.'\"",
+      "cn": "你知道那句老话吧：别想把海煮干。"
+    },
+    {
+      "source": "Keith Jenkins·RIT 采访（2022-09）",
+      "en": "\"You cannot boil the ocean.\"",
+      "cn": "你不可能把海煮干。"
+    },
+    {
+      "source": "Anneka Gupta·Rubrik 访谈",
+      "en": "\"It's really easy to boil the ocean.\"",
+      "cn": "人很容易一上来就想煮海。"
+    }
+  ]
+}
