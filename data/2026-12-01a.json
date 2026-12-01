@@ -1,0 +1,24 @@
+{
+  "phrase_en": "Give it a shot",
+  "phrase_pron": "/ɡɪv ɪt ə ʃɑːt/",
+  "meaning_cn": "<em>试一试</em>；给个机会",
+  "trap_x": "字面意思：给它一枪",
+  "trap_check": "真正意思：试一试，成不成先试了再说",
+  "examples": [
+    {
+      "source": "The New Zealand Herald · 学生受访",
+      "en": "\"Definitely give it a shot.\"",
+      "cn": "一定要去试一试。"
+    },
+    {
+      "source": "New York Post · 2026-09",
+      "en": "\"I'd give it a shot.\"",
+      "cn": "我会去试一下。"
+    },
+    {
+      "source": "Modern Family S9 · 摩登家庭",
+      "en": "\"Just give it a shot. Come on!\"",
+      "cn": "就试一试嘛，来吧！"
+    }
+  ]
+}
