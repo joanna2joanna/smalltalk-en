@@ -1,0 +1,24 @@
+{
+  "phrase_en": "slop",
+  "phrase_pron": "/slɒp/ 英音；美音 /slɑːp/",
+  "meaning_cn": "AI 批量堆出来的垃圾内容",
+  "trap_x": "字面意思：喂猪的泔水",
+  "trap_check": "真正意思：量大管饱，内容空洞，一眼就假",
+  "examples": [
+    {
+      "source": "Jensen Huang，Lex Fridman 播客（2026-03）",
+      "en": "I don't love AI slop myself.",
+      "cn": "AI 垃圾，我自己也不喜欢。"
+    },
+    {
+      "source": "The Independent（2026-03）",
+      "en": "Tilly Norwood's AI music video is abysmal slop",
+      "cn": "这支 AI 音乐视频烂得离谱。"
+    },
+    {
+      "source": "Zelda Williams，Instagram（2025-10）",
+      "en": "…other people can churn out horrible TikTok slop.",
+      "cn": "……别人批量产出 TikTok 垃圾视频。"
+    }
+  ]
+}
