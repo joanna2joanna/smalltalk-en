@@ -1,0 +1,24 @@
+{
+  "phrase_en": "running on fumes",
+  "phrase_pron": "/ˈrʌnɪŋ ɒn fjuːmz/",
+  "meaning_cn": "累到见底还硬撑",
+  "trap_x": "字面意思：靠尾气在跑",
+  "trap_check": "真正意思：油早就见底，全靠一口气撑着转",
+  "examples": [
+    {
+      "source": "Daily Mail, 2026 World Cup",
+      "en": "I'm tired, I'm running on fumes",
+      "cn": "我累了，全靠最后一口气撑着"
+    },
+    {
+      "source": "Pramila Jayapal (Aug 2026)",
+      "en": "This economy is running on fumes.",
+      "cn": "这个经济体已经快撑不住了"
+    },
+    {
+      "source": "Doughboys Double (2018)",
+      "en": "Running on fumes is how I describe myself.",
+      "cn": "我现在的状态就是靠一口气吊着"
+    }
+  ]
+}
