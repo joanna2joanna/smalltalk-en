@@ -1,0 +1,24 @@
+{
+  "phrase_en": "walk it back",
+  "phrase_pron": "/wɔːk ɪt bæk/",
+  "meaning_cn": "<em>往回收话</em>、改口",
+  "trap_x": "字面意思：把它走回去",
+  "trap_check": "真正意思：话放狠了，被追问又往回收",
+  "examples": [
+    {
+      "source": "Jan 6 hearing · Farah Griffin",
+      "en": "\"You need to walk this back.\"",
+      "cn": "这话你得往回收。"
+    },
+    {
+      "source": "BBC Radio 4 · The Now Show",
+      "en": "\"There's been a lot of walking back recently.\"",
+      "cn": "最近收回的话可不少。"
+    },
+    {
+      "source": "The Hill",
+      "en": "Social Security chief walks back retirement remark",
+      "cn": "社保局长把退休那句话收了回去。"
+    }
+  ]
+}
