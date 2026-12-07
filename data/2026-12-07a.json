@@ -1,0 +1,24 @@
+{
+  "phrase_en": "under the bus",
+  "phrase_pron": "/ˈʌndə ðə bʌs/",
+  "meaning_cn": "<em>被推出去背锅</em>",
+  "trap_x": "字面意思：在公交车底下",
+  "trap_check": "真正意思：为了自保，把队友推出去担责",
+  "examples": [
+    {
+      "source": "Reuters · Mohamed Salah, Dec 2025",
+      "en": "It seems like the club is throwing me under the bus",
+      "cn": "俱乐部这是要把我推出去背锅。"
+    },
+    {
+      "source": "Daily Express · Sean Egan",
+      "en": "They threw me under the bus.",
+      "cn": "他们直接把我推出去顶罪。"
+    },
+    {
+      "source": "Kildare Now · Cllr Noel Heavey",
+      "en": "Our grandchildren are being thrown under the bus.",
+      "cn": "我们的孙辈正被推出去当垫背。"
+    }
+  ]
+}
