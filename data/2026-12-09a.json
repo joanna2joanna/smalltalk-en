@@ -1,0 +1,24 @@
+{
+  "phrase_en": "wing it",
+  "phrase_pron": "/wɪŋ ɪt/",
+  "meaning_cn": "没准备就上，临场发挥",
+  "trap_x": "字面意思：给事情安上翅膀",
+  "trap_check": "真正意思：心里没底也照样上，边走边编",
+  "examples": [
+    {
+      "source": "We Should Talk 播客 2026-10",
+      "en": "Everyone's winging it.",
+      "cn": "大家都在硬着头皮上"
+    },
+    {
+      "source": "BBC The English We Speak",
+      "en": "Just wing it!",
+      "cn": "没准备就直接上吧"
+    },
+    {
+      "source": "Cambridge 词典例句",
+      "en": "I didn't know what to say, so I just winged it.",
+      "cn": "我不知道说什么，就随口编了"
+    }
+  ]
+}
