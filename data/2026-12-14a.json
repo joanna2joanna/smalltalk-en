@@ -1,0 +1,24 @@
+{
+  "phrase_en": "shot in the dark",
+  "phrase_pron": "/ʃɒt ɪn ðə dɑːk/",
+  "meaning_cn": "<em>瞎蒙一把</em>、碰运气",
+  "trap_x": "字面意思：在黑暗里开一枪",
+  "trap_check": "真正意思：毫无依据地试一把，成不成全靠运气",
+  "examples": [
+    {
+      "source": "LA Times · 2025-10",
+      "en": "\"It's just a giant shot in the dark, and instinct.\"",
+      "cn": "纯粹瞎蒙一把，凭一点直觉。"
+    },
+    {
+      "source": "Collins COBUILD 习语词典",
+      "en": "\"This is not a shot in the dark.\"",
+      "cn": "这不是瞎猜，我们有情报依据。"
+    },
+    {
+      "source": "BBC · 2025-11",
+      "en": "\"…a gamble, a shot in the dark.\"",
+      "cn": "这一手像场赌博，瞎蒙一枪。"
+    }
+  ]
+}
