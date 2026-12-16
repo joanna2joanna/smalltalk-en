@@ -1,0 +1,24 @@
+{
+  "phrase_en": "on the same page",
+  "phrase_pron": "/ɒn ðə seɪm peɪdʒ/",
+  "meaning_cn": "<em>想法一致</em>、信息同步",
+  "trap_x": "字面意思：在同一页纸上",
+  "trap_check": "真正意思：双方想法一致，掌握的信息也对得上，不各想各的",
+  "examples": [
+    {
+      "source": "NBA.com 太阳队 · 2026-09",
+      "en": "\"We're all on the same page.\"",
+      "cn": "我们全队想法一致。"
+    },
+    {
+      "source": "PC Gamer · 2026-09",
+      "en": "\"It helps us to be on the same page quicker.\"",
+      "cn": "能让我们更快对齐想法。"
+    },
+    {
+      "source": "YorkRegion.com · 2026-12",
+      "en": "\"…make sure we're on the same page.\"",
+      "cn": "得确认一下我们想法一致。"
+    }
+  ]
+}
