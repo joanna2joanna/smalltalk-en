@@ -1,0 +1,24 @@
+{
+  "phrase_en": "red tape",
+  "phrase_pron": "/ˌred ˈteɪp/",
+  "meaning_cn": "繁文缛节、层层审批的官僚手续",
+  "trap_x": "字面意思：红色胶带，像在说文具",
+  "trap_check": "真正意思：办事被一堆手续卡住，多指审批又慢又烦",
+  "examples": [
+    {
+      "source": "Bunnings CEO，Courier Mail（2026-04）",
+      "en": "Too much red tape has undermined business confidence",
+      "cn": "繁文缛节太多，打击了企业信心"
+    },
+    {
+      "source": "Xavier Duffy，Canberra Times（2025-03）",
+      "en": "The red tape is just killing us.",
+      "cn": "这些繁文缛节真是要了我们的命"
+    },
+    {
+      "source": "Andrew Griffith，BBC（2026-10）",
+      "en": "Endless red tape is hammering businesses",
+      "cn": "没完没了的繁文缛节正重创企业"
+    }
+  ]
+}
